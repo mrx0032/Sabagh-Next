@@ -1,23 +1,36 @@
 # Sabagh Next | صباغ
 
-Persian-first accounting and inventory application for Android and Windows.
+**Cross-platform business accounting and inventory application · Flutter / Dart · Android and Windows**
 
-![Early dashboard design prototype with explicitly synthetic values](images/sabagh-desktop-preview.png)
+نرم‌افزار یکپارچهٔ مدیریت خرید، فروش، انبار و حسابداری با رابط فارسی، مخصوص گردش‌های عملیاتی کسب‌وکار.
 
-## Visual development
-<img src="images/sabagh-mobile-demo.png" width="300" alt="Earlier mobile demo with synthetic data">
+![Windows dashboard, blue redesigned interface, demonstration data](images/sabagh-desktop-v0.9.19.png)
 
-![Invoice form prototype](images/sabagh-form-preview.png)
+<img src="images/sabagh-mobile-v0.9.19.png" alt="Android dashboard in dark mode, demonstration data" width="330">
 
-*Earlier design and isolated test views; all shown figures are fictional.*
+*Screenshots: redesigned v0.9.19 isolated demonstration workspace; all figures are fictional. Later v0.9.23 adds interface refinements.*
+
+## What it does
+
+| Module | Capability |
+|---|---|
+| Dashboard | Financial overview, purchase/sales activity, invoice counts, line and composition charts |
+| Trading | Purchase invoices, sales invoices, quotations and corrective documents |
+| Inventory | Stock visibility, item management and distinct workflows for scrap, consignment, warranty and returns |
+| Accounting | Permanent journal and registered financial documents, ledger/report navigation and document review |
+| Contacts | Customers, suppliers, individuals and companies |
+| Reports | Operational summaries, searchable tables, charts and Excel exports |
+| Backup | Import and restore workflows for legacy records, with separate backup preservation |
+| Security & usability | Application lock, Android biometric unlock support, Persian RTL, search, responsive mobile and desktop UI |
 
 ## Highlights
-- Responsive dashboards, purchasing, sales and inventory workflows
-- Structured documents and reports
-- Persian RTL and dark/light themes
-- Legacy backup import and ongoing reconciliation validation
+- 84 organized operation paths and 26 redesigned form types.
+- Light/dark interface with coordinated charts, icons and typography.
+- Latest tested design also includes circular theme transitions and loading/icon refinements.
+- Persian/Jalali layouts and readable financial tables.
+- Legacy data import and ongoing reconciliation validation.
 
-## Technology
-Flutter · Dart · Android · Windows · Local data workflows
+## Stack and quality
+Flutter · Dart · Android · Windows · Local data workflows · Automated tests
 
-This repository is documentation only. No accounting records, databases, backup files, credentials, or application source code are published.
+Legacy accounting parity and migrated opening balances require validation before production reliance. This public portfolio contains documentation and synthetic-data screens only. Source code, financial records, backups and credentials are private.
